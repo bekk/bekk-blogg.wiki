@@ -1,1 +1,2 @@
-Welcome to the bekk-blogg wiki!
+# Ting som må dokumenteres
+* Sanity Studio, datasett
