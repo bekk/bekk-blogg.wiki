@@ -2,11 +2,11 @@
 
 For å sette opp prosjektet, les [README](https://github.com/bekk/bekk-blogg)
 
-- [Tekologi-stack](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/_edit#teknologi-stack)
-- [Kode og struktur](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/_edit#kode-og-struktur)
-- [Hosting av nettsiden](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/_edit#hosting-av-nettsiden)
-- [Sanity](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/_edit#sanity-1)
-- [Konsept og Figma](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/_edit#hosting-av-nettsiden)
+- [Tekologi-stack](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#teknologi-stack)
+- [Kode og struktur](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#kode-og-struktur)
+- [Hosting av nettsiden](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#hosting-av-nettsiden)
+- [Sanity](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#sanity-1)
+- [Konsept og Figma](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#hosting-av-nettsiden)
 
 
 ## Teknologi-stack
@@ -54,7 +54,7 @@ Nedenfor ser du den delen av kodestrukturen du kommer til å forholde deg mest t
 ### web
 **/app:** Alle de viktigste filene for applikasjonen ligger her
 - **/components:** Selvstendige små-mediumstore gjenbrukbare komponenter ligger her, f.eks `Button`, `ArchiveLink`.
-- **/features:** Større og mer komplekse features ligger her, som f.eks `Header`, `Article`. (Les mer om dette [her](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/_edit#skal-en-komponent-v%C3%A6re-en-component-eller-en-feature-og-hvordan-skal-en-features-settes-opp))
+- **/features:** Større og mer komplekse features ligger her, som f.eks `Header`, `Article`. (Les mer om dette [her](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#skal-en-komponent-v%C3%A6re-en-component-eller-en-feature-og-hvordan-skal-en-features-settes-opp))
 - **/pages:** Inneholder alle sidene i applikasjonen, f.eks. `CalendarPage`, `CategoryPage`, `ArticleListPage`, `ArticlePage` _(Kommer snart)_
 - **/hooks:** Alle custom react-hooks
 - **/libs:** Inneholder felles funksjoner som brukes på tvers av sidene i prosjektet.
