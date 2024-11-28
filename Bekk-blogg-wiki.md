@@ -53,8 +53,8 @@ Nedenfor ser du den delen av kodestrukturen du kommer til å forholde deg mest t
 
 ### web
 **/app:** Alle de viktigste filene for applikasjonen ligger her
-- **/components:** Selvstendige små til mellomstore gjenbrukbare komponenter ligger her, f.eks `Button`, `ArchiveLink`.
-- **/features:** Større og mer komplekse features ligger her, som f.eks `Header`, `Article`. (Les mer om dette [her](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#skal-en-komponent-v%C3%A6re-en-component-eller-en-feature-og-hvordan-skal-en-features-settes-opp))
+- **/components:** Selvstendige små til mellomstore gjenbrukbare komponenter, f.eks `Button`, `ArchiveLink`.
+- **/features:** Større og mer komplekse features, f.eks `Header`, `Article`. (Les mer om dette [her](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#skal-en-komponent-v%C3%A6re-en-component-eller-en-feature-og-hvordan-skal-en-features-settes-opp))
 - **/pages:** Inneholder alle sidene i applikasjonen, f.eks. `CalendarPage`, `CategoryPage`, `ArticleListPage`, `ArticlePage` _(Kommer snart)_
 - **/hooks:** Alle custom react-hooks
 - **/libs:** Inneholder felles funksjoner som brukes på tvers av sidene i prosjektet.
