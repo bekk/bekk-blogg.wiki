@@ -66,7 +66,7 @@ Nedenfor ser du den delen av kodestrukturen du kommer til å forholde deg mest t
 **/public:** Her lagres fonter og bilder som brukes i prosjektet.
 
 **/utils:** Inneholder felles funksjoner som brukes på tvers av sidene i prosjektet.
-- **/sanity:** Inneholder queries mot sanity og sanity-typer
+- **/sanity:** Inneholder queries mot sanity og automatisk genererte sanity-typer fra sanity-skjemaene.
 
 **tailwind.config.js:** All tailwind-konfigurasjon
 
