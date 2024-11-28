@@ -88,16 +88,9 @@ En feature skal alltid i en mappe med _kebab-case_, f.eks. `article-list`. Denne
 Nettsiden er hostet på Vercel. Vi valgte Vercel ettersom det er lett å bruke og Bekk har en bedriftskonto her. Hvis du oppretter nye prosjektvariabler, er det viktig å legge dem til her.
 
 ## Sanity 
-- **Teaser side animasjon:** gif som vises på teaser page når den er skrudd på
-- **Adminbrukere:** Brukere som har admin-tilgang, altså tilgang til fagdag.bekk.no/admin, kan også brukes under utvikling av ny funksjonalitet som ikke er helt klar for å vises i prod enda.
-- **Slug:** autogenereres ved klikk på "generate", brukes som en id på fagdag, særlig når man skal hente arkiverte fagdager
-- **Fellesbegivenheter:** (commonActivitites), viser begivenheter som er felles for alle, som frokost, lunsj etc.
-- **Blokker med tidspunkt:** (bulk), tidsbolker som har ett eller flere bidrag i seg
-- **Kartbilder:** gjør det mulig å ha kartbilder
-- **Logo for fagdag:** (conferenceImage), brukes som banner
-- **Informasjonsblokker:** en blokk _kan_ ha tittel, beskrivelse, bilde, og vil vises under fagdag.bekk.no/info
-- **Musepeker:** her kan man laste opp musepeker for både vanlig og pointer. Hvis musepeker ikke dukker opp, sjekk at du har riktig størrelse, maks 32x32 px.
-- **Fargepalett:** fagdag-tema-farger
+- **Alle innlegg:**
+- **Forfattere:**
+- **Kategorier:**
 
 ## Hosting av nettsiden
 Nettsiden er hostet på Vercel. Vi valgte Vercel ettersom det er lett å bruke og Bekk har en bedriftskonto her. Hvis du oppretter nye prosjektvariabler, er det viktig å legge dem til her.
