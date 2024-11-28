@@ -79,10 +79,10 @@ Inneholder all logikken for Sanity.
 - **/structure:** Stuktur og oppsett av sanity studio
 
 ### Skal en komponent være en component eller en feature? Og hvordan skal en features settes opp?
-Når du lager en komponent burde du spørre deg selv "kommer denne komponenten til å brukes flere steder og er den relativt liten og ukompleks?". Hvis er og gjør det skal den i components. Alle komponenter skal være i _camelCase_. (Er det behov for å lage undermapper for å gruppere flere komponenter av samme type så gi undermappen ett passende navn med _kebab-case_, f.eks. `/buttons`, `/form-elements`)
+Når du lager en komponent burde du spørre deg selv "kommer denne komponenten til å brukes flere steder og er den relativt liten og ukompleks?". Hvis er og gjør det skal den i components. Alle komponentnavn skal være i _camelCase_. (Er det behov for å lage undermapper for å gruppere flere komponenter av samme type så gi undermappen ett passende navn med _kebab-case_, f.eks. `/buttons`, `/form-elements`)
 
 Hvis ikke det er en component er det mest sannsynlig en feature.
-En feature skal alltid i en mappe med _kebab-case_, f.eks. `article-list`. Denne mappen skal inneholde en react-fil med sammenavn som skal være hovedfilen, `ArticleList.tsx` (_camelCase_). Komponenter som kun tilhører denne featuren og ikke gjenbrukes andre steder i koden skal ligger i denne mappen og filnavnet skal være i _camelCase_.
+En feature skal alltid i en mappe med _kebab-case_, f.eks. `/article-list`. Denne mappen skal inneholde en react-fil med samme navn, f.eks. `ArticleList.tsx` (_camelCase_). Dette kommer til å være hovedfilen i mappen. Komponenter som kun tilhører denne featuren og ikke skal gjenbrukes andre steder i applikasjonen skal ligge i denne mappen og filnavnet skal være i _camelCase_.
 
 ## Hosting av nettsiden
 Nettsiden er hostet på Vercel. Vi valgte Vercel ettersom det er lett å bruke og Bekk har en bedriftskonto her. Hvis du oppretter nye prosjektvariabler, er det viktig å legge dem til her.
