@@ -79,9 +79,9 @@ Inneholder all logikken for Sanity.
 - **/structure:** Stuktur og oppsett av sanity studio
 
 ### Skal en komponent være en component eller en feature? Og hvordan skal en features settes opp?
-Når du lager en komponent burde spørsmålet være "Brukes denne flere steder og er den relativt liten og ukompleks?". Hvis den gjør og er det skal den i components. Alle komponenter skal være i `camelCase`. Er det behov for å lage undermapper for å gruppere flere komponenter av samme type så gi undermappen passende navn med `kebab-case`, f.eks. `/buttons`, `/form-elements`
+Når du lager en komponent burde spørsmålet være "Brukes denne flere steder og er den relativt liten og ukompleks?". Hvis den gjør og er det skal den i components. Alle komponenter skal være i `camelCase`. (Er det behov for å lage undermapper for å gruppere flere komponenter av samme type så gi undermappen ett passende navn med `kebab-case`, f.eks. `/buttons`, `/form-elements`)
 
-Hvis ikke er det mest sannsynlig en feature.
+Hvis ikke det er en component er det mest sannsynlig en feature.
 En feature skal alltid i en mappe med `kebab-case`, f.eks. `article-list`. Denne mappen skal inneholde en react-fil med sammenavn som skal være hovedfilen, ArticleList.tsx (`camelCase`). Komponenter som kun tilhører denne featuren og ikke gjenbrukes andre steder i koden skal ligger i denne mappen og filnavnet skal være i _camelCase_.
 
 ## Hosting av nettsiden
