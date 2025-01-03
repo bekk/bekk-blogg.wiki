@@ -2,13 +2,6 @@
 
 For å sette opp prosjektet, les [README](https://github.com/bekk/bekk-blogg)
 
-- [Tekologi-stack](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#teknologi-stack)
-- [Kode og struktur](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#kode-og-struktur)
-- [Hosting av nettsiden](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#hosting-av-nettsiden)
-- [Sanity](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#sanity-1)
-- [Konsept og Figma](https://github.com/bekk/bekk-blogg/wiki/Bekk-blogg-wiki/#hosting-av-nettsiden)
-
-
 ## Teknologi-stack
 
 - **Remix.js**: Vi benytter Remix.js, et rammeverk bygget på React, som støtter serverside-rendering.
