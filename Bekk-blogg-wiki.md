@@ -102,22 +102,9 @@ Nettsiden er hostet på Vercel. Vi valgte Vercel ettersom det er lett å bruke o
 [Figma](https://www.figma.com/files/1035322004213262215/project/288187421)
 
 ## Algolia
-[Algolia](https://www.figma.com/files/1035322004213262215/project/288187421) brukes til søk og anbefaling av relatert innhold. Hver gang en endring utføres og publiseres i sanity, fyres et webhook av, slik at innholdet i algolia er syncet med sanity. Kun de viktigste delene av innlegget er i algolia:
-- objectID
-- title
-- authors
-- tags
-- availableFrom
-- type
-- coverImage
-- summary
-- wordCount
-- slug
-- availableFromMillis
+[Algolia](https://www.figma.com/files/1035322004213262215/project/288187421) brukes til søk og anbefaling av relatert innhold. Etter aller første gangen algolia er indeksert, vil alle endringer bli automatisk syncet i algolia. Har man behov for å indeksere alt på nytt kan dette gjøres med kodeforslaget under. Hver gang en endring utføres og publiseres i sanity, fyres et webhook av, slik at innholdet i algolia er syncet med sanity. 
 
-Etter første gangen algolia er indeksert, vil alle endringer bli automatisk syncet i algolia. Har man behov for å indeksere alt på nytt kan dette gjøres med kodeforslaget under.
-
-<details>
+<details>(init-index)
 <summary>Indeksere algolia + sanity første gang</summary>
 
 ````
@@ -165,5 +152,25 @@ export const get = async (request) => {
 Kilde: https://hdoro.dev/integrating-sanity-io-algolia
 
 </details>
+
+
+Kun de viktigste delene av innlegget er i algolia:
+- objectID
+- title
+- authors
+- tags
+- availableFrom
+- type
+- coverImage
+- summary
+- wordCount
+- slug
+- availableFromMillis
+
+
+Det finnes to indekser
+- christmas_prod (brukes i prod 😉)
+- christmas_dev
+
 
 ## Brevo
